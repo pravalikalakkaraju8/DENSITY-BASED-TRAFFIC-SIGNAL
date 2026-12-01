@@ -1,0 +1,6 @@
+{
+  "name": "SmartFlow 4-Way — Density-Based Traffic Signal Simulation",
+  "description": "Interactive four-road density-based traffic signal simulation using IR vehicle sensors, Arduino microcontroller logic, and dynamic Green/Yellow/Red LED timing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
